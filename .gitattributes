@@ -1,0 +1,7 @@
+* text=auto
+*.md text eol=lf
+*.csv text eol=lf
+*.json text eol=lf
+*.png binary
+/docs/research.md export-ignore
+/docs/release-plan.md export-ignore

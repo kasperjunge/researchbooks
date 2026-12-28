@@ -1,0 +1,8 @@
+{
+  "path": "evidence/EV001.md",
+  "inputs": {
+    "E001": "science:ec1f9269a6a0ee1781509871fd2baef902f1b3ee02eb0535d88a9c5929968a83",
+    "artifact:results/temperatures.csv": "26ca077d37daf61b0e7d72e7a3b4f67191d54a6a2f5b73ceb2b1170ba05e8a3a"
+  },
+  "reason": "Checked the subtraction against the first transcription."
+}

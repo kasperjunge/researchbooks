@@ -1,0 +1,8 @@
+{
+  "experiment": "E001",
+  "goal": "G001",
+  "at": "2026-12-28T17:01:56.324371+00:00",
+  "previous": null,
+  "prediction": "The shaded site will be at least 1 °C cooler at noon.",
+  "protocol": "goal: G001\nid: E001\nquestions:\n- Q001\n# Noon comparison\n\nSubtract the shaded reading from the exposed reading. Compare the difference\nwith the 1 °C threshold before rounding."
+}

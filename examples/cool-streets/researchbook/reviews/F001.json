@@ -1,0 +1,7 @@
+{
+  "path": "findings/F001.md",
+  "inputs": {
+    "EV001": "science:60168c6732ea6fbdbd1cb675a84d3c32159eed68ee49fd2d950a8e7dde5efa48"
+  },
+  "reason": "The recorded difference exceeds the threshold."
+}

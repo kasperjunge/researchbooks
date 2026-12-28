@@ -1,0 +1,48 @@
+[project]
+name = "researchbooks"
+version = "0.3.0"
+description = "Maintain a shared research record for humans and coding agents"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Kasper Junge" }]
+classifiers = ["Development Status :: 3 - Alpha"]
+requires-python = ">=3.11"
+dependencies = [
+    "markdown-it-py>=4.4.0",
+    "pyyaml>=6",
+]
+
+[project.urls]
+Repository = "https://github.com/kasperjunge/researchbooks"
+Issues = "https://github.com/kasperjunge/researchbooks/issues"
+
+[project.scripts]
+researchbooks = "researchbooks.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.sdist]
+include = [
+    "/src", "/tests", "/skills", "/examples", "/assets", "/uv.lock",
+    "/docs/guide.md", "/docs/design.md", "/docs/first-trial.md",
+    "/CONTRIBUTING.md", "/SECURITY.md",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/researchbooks"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
