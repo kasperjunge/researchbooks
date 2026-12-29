@@ -1,6 +1,6 @@
 # ![Researchbooks](assets/readme-banner.png)
 
-**Pick up an investigation where the last chat ended.**
+**A tool to help agents make novel discoveries through research.**
 
 Researchbooks gives you and your coding agent a shared research notebook in
 Markdown. You agree on a goal. The agent records what it tried, what it found
